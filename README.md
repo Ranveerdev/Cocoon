@@ -80,7 +80,7 @@ cacoon/
 Clone the repository and launch a Whisperer node:
 ```bash
 git clone https://github.com
-cd cacoon
+cd Cacoon
 bash ./host.sh
 ```
 On first run, `whisperer.py` generates a persistent `ED25519-V3` private key (`.tor_host_data/whisperer_onion.key`) and prints your permanent `.onion` address:
