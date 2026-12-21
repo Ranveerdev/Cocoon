@@ -1,0 +1,10 @@
+.venv/
+.tor_host_data/
+.tor_client_data/
+*.key
+*.crt
+*.pem
+__pycache__/
+*.pyc
+results.csv
+domains.txt

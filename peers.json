@@ -1,0 +1,8 @@
+{
+  "quorum_required": 1,
+  "timeout_seconds": 15,
+  "whisperers": [
+    " hu3yelyxoleotzn5t4yxobmw3nfi47wpkwg7injwmqj55hxfzm2337id.onion:9000",
+    "replace_with_whisperer_2_56_char_address.onion:9000"
+  ]
+}
