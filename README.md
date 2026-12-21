@@ -1,5 +1,11 @@
 # Cacoon — Decentralized CA Verification Proxy over Tor
 
+
+<img width="400" height="225" alt="2026-12-21 22-56-03" src="https://github.com/user-attachments/assets/dc3f849e-f638-49ab-ab3d-af788683a291" />
+
+
+
+
 **Cacoon** is a lightweight, zero-blockchain decentralized Certificate Authority (CA) verification system that protects HTTPS traffic against localized Man-in-the-Middle (MITM) interception, rogue Root CAs, and single-CA compromises.
 
 Instead of blindly trusting a single local TLS handshake over an untrusted network, Cacoon separates the **verification control plane** (routed anonymously through a quorum of Tor v3 `.onion` Whisperer nodes) from the **browsing data plane** (direct high-speed TLS once the server's public key is proven authentic).
